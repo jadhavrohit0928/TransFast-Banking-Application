@@ -1,0 +1,16 @@
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\bin\Debug\net8.0\NexaBank.Application.deps.json
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\bin\Debug\net8.0\NexaBank.Application.dll
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\bin\Debug\net8.0\NexaBank.Application.pdb
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\bin\Debug\net8.0\NexaBank.Domain.dll
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\bin\Debug\net8.0\NexaBank.Domain.pdb
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\obj\Debug\net8.0\NexaBank.Application.csproj.AssemblyReference.cache
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\obj\Debug\net8.0\NexaBank.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\obj\Debug\net8.0\NexaBank.Application.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\obj\Debug\net8.0\NexaBank.Application.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\obj\Debug\net8.0\NexaBank.Application.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\obj\Debug\net8.0\NexaBank.Application.sourcelink.json
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\obj\Debug\net8.0\NexaBank.CCFFBEFA.Up2Date
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\obj\Debug\net8.0\NexaBank.Application.dll
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\obj\Debug\net8.0\refint\NexaBank.Application.dll
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\obj\Debug\net8.0\NexaBank.Application.pdb
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Application\obj\Debug\net8.0\ref\NexaBank.Application.dll

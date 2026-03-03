@@ -1,0 +1,7 @@
+You did not give me what exactly I want all bank should manage there customers and admin manage all banks this I want in my project means admin should not take the burden of individual banks customer request the bank should worry about the ticket raised by there respective customers. { what you gave me, you gave me exact login and dasboard page as users age as per my request the admin and banks should have respected functionalities in there Dashboard I am sharing architecture again and give me the exact thing what I want also I want to add one thing in all banks that they should add money into there respective account holders to manage bank balance untill the user bank balance will be zero. 
+
+And one functionality is not working that when account creation I am not able to select the account type which is Saving, Current, Deposite So please fix It and also with that I dont get the account details on my profile so I wont be able to share the money to the other beneficiary accounts. One more validation I want the account balance should be min Rs.10000 not less than that .
+
+###
+
+Give me all things with changes exactly what I want. Thank you

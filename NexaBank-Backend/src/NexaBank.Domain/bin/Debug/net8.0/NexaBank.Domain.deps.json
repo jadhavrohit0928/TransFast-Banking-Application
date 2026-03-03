@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "NexaBank.Domain/1.0.0": {
+        "runtime": {
+          "NexaBank.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "NexaBank.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

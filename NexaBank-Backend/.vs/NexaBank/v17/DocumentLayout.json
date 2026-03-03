@@ -1,0 +1,697 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Migrations\\20260303131135_AddRoleAndChangeRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\NexaBank.Infrastructure\\Migrations\\20260303131135_AddRoleAndChangeRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.api\\controllers\\bankmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|solutionrelative:src\\nexabank.api\\controllers\\bankmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|solutionrelative:src\\nexabank.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\migrations\\20260302120528_addadminandchangerequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\migrations\\20260302120528_addadminandchangerequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.api\\controllers\\changerequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|solutionrelative:src\\nexabank.api\\controllers\\changerequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.domain\\entities\\changerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|solutionrelative:src\\nexabank.domain\\entities\\changerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.application\\dtos\\auth\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|solutionrelative:src\\nexabank.application\\dtos\\auth\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.application\\dtos\\account\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|solutionrelative:src\\nexabank.application\\dtos\\account\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|solutionrelative:src\\nexabank.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\data\\adminseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\data\\adminseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|solutionrelative:src\\nexabank.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\services\\supportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\services\\supportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|solutionrelative:src\\nexabank.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.api\\controllers\\supportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|solutionrelative:src\\nexabank.api\\controllers\\supportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.application\\dtos\\support\\supportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|solutionrelative:src\\nexabank.application\\dtos\\support\\supportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\migrations\\20260301184017_initialmigrationchanged.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\migrations\\20260301184017_initialmigrationchanged.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.api\\controllers\\kyccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|solutionrelative:src\\nexabank.api\\controllers\\kyccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.api\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|solutionrelative:src\\nexabank.api\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.api\\controllers\\beneficiarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|solutionrelative:src\\nexabank.api\\controllers\\beneficiarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\services\\kycservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\services\\kycservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\services\\beneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\services\\beneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.application\\dtos\\transaction\\transactiondtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|solutionrelative:src\\nexabank.application\\dtos\\transaction\\transactiondtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.application\\interfaces\\iservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|solutionrelative:src\\nexabank.application\\interfaces\\iservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.application\\dtos\\benificiary\\benificiarydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|solutionrelative:src\\nexabank.application\\dtos\\benificiary\\benificiarydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.application\\dtos\\notification\\notificationdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|solutionrelative:src\\nexabank.application\\dtos\\notification\\notificationdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.domain\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|solutionrelative:src\\nexabank.domain\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|solutionrelative:src\\nexabank.domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.domain\\entities\\supportticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|solutionrelative:src\\nexabank.domain\\entities\\supportticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.domain\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|solutionrelative:src\\nexabank.domain\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.domain\\entities\\benificiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|solutionrelative:src\\nexabank.domain\\entities\\benificiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|solutionrelative:src\\nexabank.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|solutionrelative:src\\nexabank.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.api\\nexabank.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|src\\NexaBank.API\\NexaBank.API.csproj|solutionrelative:src\\nexabank.api\\nexabank.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\nexabank.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\nexabank.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.application\\nexabank.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0002-0002-0002-000000000002}|src\\NexaBank.Application\\NexaBank.Application.csproj|solutionrelative:src\\nexabank.application\\nexabank.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.domain\\nexabank.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|src\\NexaBank.Domain\\NexaBank.Domain.csproj|solutionrelative:src\\nexabank.domain\\nexabank.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|c:\\users\\rohit\\desktop\\transfast\\nexabank\\src\\nexabank.infrastructure\\migrations\\20260301103151_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-0004-0004-000000000004}|src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj|solutionrelative:src\\nexabank.infrastructure\\migrations\\20260301103151_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260303131135_AddRoleAndChangeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Migrations\\20260303131135_AddRoleAndChangeRequest.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Migrations\\20260303131135_AddRoleAndChangeRequest.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Migrations\\20260303131135_AddRoleAndChangeRequest.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Migrations\\20260303131135_AddRoleAndChangeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T13:11:35.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260302120528_AddAdminAndChangeRequests.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Migrations\\20260302120528_AddAdminAndChangeRequests.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Migrations\\20260302120528_AddAdminAndChangeRequests.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Migrations\\20260302120528_AddAdminAndChangeRequests.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Migrations\\20260302120528_AddAdminAndChangeRequests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:05:29.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChangeRequestController.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\ChangeRequestController.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.API\\Controllers\\ChangeRequestController.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\ChangeRequestController.cs",
+              "RelativeToolTip": "src\\NexaBank.API\\Controllers\\ChangeRequestController.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAmwIEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:45:18.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChangeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\ChangeRequest.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Domain\\Entities\\ChangeRequest.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\ChangeRequest.cs",
+              "RelativeToolTip": "src\\NexaBank.Domain\\Entities\\ChangeRequest.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:36:58.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BankManagerController.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\BankManagerController.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.API\\Controllers\\BankManagerController.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\BankManagerController.cs",
+              "RelativeToolTip": "src\\NexaBank.API\\Controllers\\BankManagerController.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAmwOoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:36:09.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.API\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "src\\NexaBank.API\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAmwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:34:45.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Data\\AdminSeeder.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Data\\AdminSeeder.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Data\\AdminSeeder.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Data\\AdminSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:26:24.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260301184017_InitialMigrationChanged.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Migrations\\20260301184017_InitialMigrationChanged.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Migrations\\20260301184017_InitialMigrationChanged.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Migrations\\20260301184017_InitialMigrationChanged.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Migrations\\20260301184017_InitialMigrationChanged.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:40:18.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "KycController.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\KycController.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.API\\Controllers\\KycController.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\KycController.cs",
+              "RelativeToolTip": "src\\NexaBank.API\\Controllers\\KycController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA8wAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:33:40.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NotificationController.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\NotificationController.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.API\\Controllers\\NotificationController.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\NotificationController.cs",
+              "RelativeToolTip": "src\\NexaBank.API\\Controllers\\NotificationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:33:23.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SupportController.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\SupportController.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.API\\Controllers\\SupportController.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\SupportController.cs",
+              "RelativeToolTip": "src\\NexaBank.API\\Controllers\\SupportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:33:00.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BeneficiaryController.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\BeneficiaryController.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.API\\Controllers\\BeneficiaryController.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\BeneficiaryController.cs",
+              "RelativeToolTip": "src\\NexaBank.API\\Controllers\\BeneficiaryController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAuwAEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:31:13.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "KycService.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\KycService.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Services\\KycService.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\KycService.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Services\\KycService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAUwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:27:38.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Services\\NotificationService.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\NotificationService.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Services\\NotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:26:32.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SupportService.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\SupportService.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Services\\SupportService.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\SupportService.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Services\\SupportService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA5wDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:25:43.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BeneficiaryService.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\BeneficiaryService.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Services\\BeneficiaryService.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\BeneficiaryService.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Services\\BeneficiaryService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwAEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:24:44.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TransactionDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\DTOs\\Transaction\\TransactionDtos.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Application\\DTOs\\Transaction\\TransactionDtos.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\DTOs\\Transaction\\TransactionDtos.cs",
+              "RelativeToolTip": "src\\NexaBank.Application\\DTOs\\Transaction\\TransactionDtos.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:20:27.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IServices.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\Interfaces\\IServices.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Application\\Interfaces\\IServices.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\Interfaces\\IServices.cs",
+              "RelativeToolTip": "src\\NexaBank.Application\\Interfaces\\IServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:17:40.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NotificationDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\DTOs\\Notification\\NotificationDtos.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Application\\DTOs\\Notification\\NotificationDtos.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\DTOs\\Notification\\NotificationDtos.cs",
+              "RelativeToolTip": "src\\NexaBank.Application\\DTOs\\Notification\\NotificationDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:17:12.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SupportDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\DTOs\\Support\\SupportDtos.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Application\\DTOs\\Support\\SupportDtos.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\DTOs\\Support\\SupportDtos.cs",
+              "RelativeToolTip": "src\\NexaBank.Application\\DTOs\\Support\\SupportDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:15:31.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BenificiaryDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\DTOs\\Benificiary\\BenificiaryDtos.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Application\\DTOs\\Benificiary\\BenificiaryDtos.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\DTOs\\Benificiary\\BenificiaryDtos.cs",
+              "RelativeToolTip": "src\\NexaBank.Application\\DTOs\\Benificiary\\BenificiaryDtos.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvxwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:13:45.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\DTOs\\Account\\AccountDto.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Application\\DTOs\\Account\\AccountDto.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\DTOs\\Account\\AccountDto.cs",
+              "RelativeToolTip": "src\\NexaBank.Application\\DTOs\\Account\\AccountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:12:19.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\DTOs\\Auth\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Application\\DTOs\\Auth\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\DTOs\\Auth\\AuthDtos.cs",
+              "RelativeToolTip": "src\\NexaBank.Application\\DTOs\\Auth\\AuthDtos.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:11:45.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAqwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:10:48.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\Transaction.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Domain\\Entities\\Transaction.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\Transaction.cs",
+              "RelativeToolTip": "src\\NexaBank.Domain\\Entities\\Transaction.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:10:12.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\Account.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Domain\\Entities\\Account.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\Account.cs",
+              "RelativeToolTip": "src\\NexaBank.Domain\\Entities\\Account.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:08:48.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "src\\NexaBank.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAywBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:07:57.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SupportTicket.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\SupportTicket.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Domain\\Entities\\SupportTicket.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\SupportTicket.cs",
+              "RelativeToolTip": "src\\NexaBank.Domain\\Entities\\SupportTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:07:37.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\Notification.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Domain\\Entities\\Notification.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\Notification.cs",
+              "RelativeToolTip": "src\\NexaBank.Domain\\Entities\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:06:39.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Benificiary.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\Benificiary.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Domain\\Entities\\Benificiary.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\Entities\\Benificiary.cs",
+              "RelativeToolTip": "src\\NexaBank.Domain\\Entities\\Benificiary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:05:37.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\NexaBank.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\NexaBank.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAB4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-01T10:40:39.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "src\\NexaBank.API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T10:36:20.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.API\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "src\\NexaBank.API\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T10:36:16.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20260301103151_InitialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Migrations\\20260301103151_InitialMigration.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Migrations\\20260301103151_InitialMigration.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Migrations\\20260301103151_InitialMigration.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Migrations\\20260301103151_InitialMigration.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T10:31:51.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\Program.cs",
+              "RelativeToolTip": "src\\NexaBank.API\\Program.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAYwIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T10:23:02.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\TransactionService.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Services\\TransactionService.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\TransactionService.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Services\\TransactionService.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T10:22:07.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Services\\AccountService.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\AccountService.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Services\\AccountService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwD8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T10:21:52.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\Services\\AuthService.cs",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\Services\\AuthService.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T10:21:38.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "NexaBank.API.csproj",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\NexaBank.API.csproj",
+              "RelativeDocumentMoniker": "src\\NexaBank.API\\NexaBank.API.csproj",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.API\\NexaBank.API.csproj",
+              "RelativeToolTip": "src\\NexaBank.API\\NexaBank.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T10:18:09.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "NexaBank.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj",
+              "RelativeToolTip": "src\\NexaBank.Infrastructure\\NexaBank.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T10:18:07.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "NexaBank.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\NexaBank.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\NexaBank.Domain\\NexaBank.Domain.csproj",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Domain\\NexaBank.Domain.csproj",
+              "RelativeToolTip": "src\\NexaBank.Domain\\NexaBank.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T10:18:06.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "NexaBank.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\NexaBank.Application.csproj",
+              "RelativeDocumentMoniker": "src\\NexaBank.Application\\NexaBank.Application.csproj",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\TransFast\\NexaBank\\src\\NexaBank.Application\\NexaBank.Application.csproj",
+              "RelativeToolTip": "src\\NexaBank.Application\\NexaBank.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T10:18:01.909Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

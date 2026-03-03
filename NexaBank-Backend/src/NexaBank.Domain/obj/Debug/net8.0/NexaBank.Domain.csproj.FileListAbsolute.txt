@@ -1,0 +1,12 @@
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Domain\bin\Debug\net8.0\NexaBank.Domain.deps.json
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Domain\bin\Debug\net8.0\NexaBank.Domain.dll
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Domain\bin\Debug\net8.0\NexaBank.Domain.pdb
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Domain\obj\Debug\net8.0\NexaBank.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Domain\obj\Debug\net8.0\NexaBank.Domain.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Domain\obj\Debug\net8.0\NexaBank.Domain.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Domain\obj\Debug\net8.0\NexaBank.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Domain\obj\Debug\net8.0\NexaBank.Domain.sourcelink.json
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Domain\obj\Debug\net8.0\NexaBank.Domain.dll
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Domain\obj\Debug\net8.0\refint\NexaBank.Domain.dll
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Domain\obj\Debug\net8.0\NexaBank.Domain.pdb
+C:\Users\Rohit\Desktop\TransFast\NexaBank\src\NexaBank.Domain\obj\Debug\net8.0\ref\NexaBank.Domain.dll
